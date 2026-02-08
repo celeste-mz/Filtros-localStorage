@@ -1,0 +1,14 @@
+body {
+    background-image: url(../Images/Fondo.png);
+    background-size: cover;
+    color: white;
+}
+
+#encabezado {
+    color: black;
+}
+
+.card {
+    color: black;
+    background-color: antiquewhite;
+}
